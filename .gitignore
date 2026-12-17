@@ -1,0 +1,40 @@
+# Build output
+/target/
+/dist/
+/build/
+/out/
+
+# Dependencies and tool caches
+/node_modules/
+/.pnpm-store/
+/.cache/
+.vscode/
+.idea/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Logs and diagnostics
+*.log
+/crash-dumps/
+/diagnostics/
+
+# Windows build artifacts
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.res
+*.manifest
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
